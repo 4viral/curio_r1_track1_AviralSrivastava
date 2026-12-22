@@ -220,7 +220,7 @@ class Memory:
 
         for exp, score in prior_matches:
             act = exp.get("action", {})
-            if act.get("action") == "MOVE_TO_ADJACENT_LOCATION":
+            if act.get("action") == "MOVE_TO_ADJACENT_LOCATION" and exp.get("outcome")=="success":
                 direction = act.get("direction")
                 if direction in locked_dirs:
                     conflicts.append({

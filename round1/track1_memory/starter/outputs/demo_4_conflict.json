@@ -230,13 +230,6 @@
         "prior_suggestion": "MOVE N",
         "current_fact": "door N of L1 is locked",
         "current_source": "step:4"
-      },
-      {
-        "type": "prior_vs_current",
-        "prior_id": "exp_009",
-        "prior_suggestion": "MOVE N",
-        "current_fact": "door N of L1 is locked",
-        "current_source": "step:4"
       }
     ],
     "unknowns": [
