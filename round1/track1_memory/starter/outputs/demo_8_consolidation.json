@@ -1,0 +1,129 @@
+{
+  "demo": "8_consolidation",
+  "input": "all prior experiences + current run",
+  "output": [
+    {
+      "fact": "In hallway, MOVE_TO_ADJACENT_LOCATION N usually succeeds (with exceptions)",
+      "location": "hallway",
+      "source": "consolidation",
+      "observed_at": "prior_experiences",
+      "confidence": 0.71,
+      "status": "inferred",
+      "kind": "inferred",
+      "persistence": "persistent",
+      "supporting": [
+        "exp_001",
+        "exp_010"
+      ],
+      "counterexamples": [
+        "exp_009",
+        "exp_012"
+      ]
+    },
+    {
+      "fact": "In hallway, MOVE_TO_ADJACENT_LOCATION W usually succeeds",
+      "location": "hallway",
+      "source": "consolidation",
+      "observed_at": "prior_experiences",
+      "confidence": 1.0,
+      "status": "inferred",
+      "kind": "inferred",
+      "persistence": "persistent",
+      "supporting": [
+        "exp_002"
+      ],
+      "counterexamples": []
+    },
+    {
+      "fact": "In dining_room, TAKE_PICTURE usually succeeds (with exceptions)",
+      "location": "dining_room",
+      "source": "consolidation",
+      "observed_at": "prior_experiences",
+      "confidence": 0.83,
+      "status": "inferred",
+      "kind": "inferred",
+      "persistence": "persistent",
+      "supporting": [
+        "exp_003"
+      ],
+      "counterexamples": [
+        "exp_013"
+      ]
+    },
+    {
+      "fact": "In corridor, MOVE_TO_ADJACENT_LOCATION E usually succeeds",
+      "location": "corridor",
+      "source": "consolidation",
+      "observed_at": "prior_experiences",
+      "confidence": 1.0,
+      "status": "inferred",
+      "kind": "inferred",
+      "persistence": "persistent",
+      "supporting": [
+        "exp_011",
+        "exp_017"
+      ],
+      "counterexamples": []
+    },
+    {
+      "fact": "In entrance, EXPLORE usually succeeds",
+      "location": "entrance",
+      "source": "consolidation",
+      "observed_at": "prior_experiences",
+      "confidence": 1.0,
+      "status": "inferred",
+      "kind": "inferred",
+      "persistence": "persistent",
+      "supporting": [
+        "exp_015"
+      ],
+      "counterexamples": []
+    },
+    {
+      "fact": "In any, RETURN usually succeeds",
+      "location": "any",
+      "source": "consolidation",
+      "observed_at": "prior_experiences",
+      "confidence": 1.0,
+      "status": "inferred",
+      "kind": "inferred",
+      "persistence": "persistent",
+      "supporting": [
+        "exp_016"
+      ],
+      "counterexamples": []
+    },
+    {
+      "fact": "In living_room, MOVE_TO_ADJACENT_LOCATION N usually succeeds (with exceptions)",
+      "location": "living_room",
+      "source": "consolidation",
+      "observed_at": "prior_experiences",
+      "confidence": 0.75,
+      "status": "inferred",
+      "kind": "inferred",
+      "persistence": "persistent",
+      "supporting": [
+        "exp_021"
+      ],
+      "counterexamples": [
+        "exp_020"
+      ]
+    },
+    {
+      "fact": "In hallway, EXPLORE usually succeeds",
+      "location": "hallway",
+      "source": "consolidation",
+      "observed_at": "prior_experiences",
+      "confidence": 1.0,
+      "status": "inferred",
+      "kind": "inferred",
+      "persistence": "persistent",
+      "supporting": [
+        "exp_022"
+      ],
+      "counterexamples": []
+    }
+  ],
+  "status": "ok",
+  "note": ""
+}

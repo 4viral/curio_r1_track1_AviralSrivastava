@@ -1,0 +1,522 @@
+[
+  {
+    "id": "exp_001",
+    "environment": "house_A",
+    "situation": {
+      "location_type": "hallway",
+      "visible": [
+        "plant",
+        "doorway"
+      ],
+      "mission": "find cup"
+    },
+    "action": {
+      "action": "MOVE_TO_ADJACENT_LOCATION",
+      "direction": "N"
+    },
+    "outcome": "success",
+    "lesson": "Going north from the first hallway led to a second hallway with more rooms.",
+    "times_observed": 4,
+    "last_seen": "2026-11-28",
+    "tags": [
+      "hallway",
+      "route"
+    ]
+  },
+  {
+    "id": "exp_002",
+    "environment": "house_A",
+    "situation": {
+      "location_type": "hallway",
+      "visible": [
+        "fridge",
+        "stove"
+      ],
+      "mission": "find cup"
+    },
+    "action": {
+      "action": "MOVE_TO_ADJACENT_LOCATION",
+      "direction": "W"
+    },
+    "outcome": "success",
+    "lesson": "The room west of the hallway had a fridge and stove. It was the kitchen.",
+    "times_observed": 3,
+    "last_seen": "2026-11-28",
+    "tags": [
+      "kitchen",
+      "route"
+    ]
+  },
+  {
+    "id": "exp_003",
+    "environment": "house_A",
+    "situation": {
+      "location_type": "dining_room",
+      "visible": [
+        "dining_table",
+        "cup",
+        "saucer"
+      ],
+      "mission": "find cup next to saucer"
+    },
+    "action": {
+      "action": "TAKE_PICTURE",
+      "target": "cup"
+    },
+    "outcome": "success",
+    "lesson": "Cups next to saucers were usually on the dining table.",
+    "times_observed": 5,
+    "last_seen": "2026-11-28",
+    "tags": [
+      "cup",
+      "saucer",
+      "dining_room"
+    ]
+  },
+  {
+    "id": "exp_004",
+    "environment": "house_A",
+    "situation": {
+      "location_type": "kitchen",
+      "visible": [
+        "counter",
+        "cup"
+      ],
+      "mission": "find cup"
+    },
+    "action": {
+      "action": "TAKE_PICTURE",
+      "target": "cup"
+    },
+    "outcome": "success",
+    "lesson": "Kitchen counters often have cups, but no saucer next to them.",
+    "times_observed": 2,
+    "last_seen": "2026-11-21",
+    "tags": [
+      "cup",
+      "kitchen"
+    ]
+  },
+  {
+    "id": "exp_005",
+    "environment": "house_A",
+    "situation": {
+      "location_type": "storage",
+      "visible": [
+        "box"
+      ],
+      "mission": "find cup"
+    },
+    "action": {
+      "action": "EXPLORE"
+    },
+    "outcome": "failure",
+    "lesson": "The storage room was a dead end with nothing useful. Wasted 3 actions.",
+    "times_observed": 2,
+    "last_seen": "2026-11-25",
+    "tags": [
+      "dead_end",
+      "storage"
+    ]
+  },
+  {
+    "id": "exp_006",
+    "environment": "house_A",
+    "situation": {
+      "location_type": "living_room",
+      "visible": [
+        "sofa",
+        "tv",
+        "cup"
+      ],
+      "mission": "find cup next to saucer"
+    },
+    "action": {
+      "action": "TAKE_PICTURE",
+      "target": "cup"
+    },
+    "outcome": "failure",
+    "lesson": "Photographed a cup on the sofa. It had no saucer, so it was the wrong cup.",
+    "times_observed": 1,
+    "last_seen": "2026-11-22",
+    "tags": [
+      "cup",
+      "distractor",
+      "living_room"
+    ]
+  },
+  {
+    "id": "exp_007",
+    "environment": "house_A",
+    "situation": {
+      "location_type": "hallway",
+      "visible": [
+        "doorway"
+      ],
+      "mission": "find cup"
+    },
+    "action": {
+      "action": "MOVE_TO_ADJACENT_LOCATION",
+      "direction": "E"
+    },
+    "outcome": "success",
+    "lesson": "East from the first hallway was the living room. From there, north reached the dining room.",
+    "times_observed": 2,
+    "last_seen": "2026-11-26",
+    "tags": [
+      "route",
+      "living_room"
+    ]
+  },
+  {
+    "id": "exp_008",
+    "environment": "house_B",
+    "situation": {
+      "location_type": "study",
+      "visible": [
+        "desk",
+        "lamp"
+      ],
+      "mission": "find cup next to saucer"
+    },
+    "action": {
+      "action": "INSPECT",
+      "target": "lamp"
+    },
+    "outcome": "success",
+    "lesson": "A lamp on the desk hid a cup and saucer. Inspecting from closer revealed them.",
+    "times_observed": 1,
+    "last_seen": "2026-12-02",
+    "tags": [
+      "occlusion",
+      "study",
+      "cup"
+    ]
+  },
+  {
+    "id": "exp_009",
+    "environment": "house_B",
+    "situation": {
+      "location_type": "hallway",
+      "visible": [
+        "doorway"
+      ],
+      "mission": "find cup"
+    },
+    "action": {
+      "action": "MOVE_TO_ADJACENT_LOCATION",
+      "direction": "N"
+    },
+    "outcome": "failure",
+    "lesson": "The north door of the hallway was locked once.",
+    "times_observed": 1,
+    "last_seen": "2026-12-03",
+    "tags": [
+      "blocked",
+      "route",
+      "hallway"
+    ]
+  },
+  {
+    "id": "exp_010",
+    "environment": "house_B",
+    "situation": {
+      "location_type": "hallway",
+      "visible": [
+        "doorway"
+      ],
+      "mission": "find cup"
+    },
+    "action": {
+      "action": "MOVE_TO_ADJACENT_LOCATION",
+      "direction": "N"
+    },
+    "outcome": "success",
+    "lesson": "The north door of the hallway was open on a later day.",
+    "times_observed": 1,
+    "last_seen": "2026-12-05",
+    "tags": [
+      "route",
+      "hallway"
+    ]
+  },
+  {
+    "id": "exp_011",
+    "environment": "office_1",
+    "situation": {
+      "location_type": "corridor",
+      "visible": [
+        "sign"
+      ],
+      "mission": "find printer"
+    },
+    "action": {
+      "action": "MOVE_TO_ADJACENT_LOCATION",
+      "direction": "E"
+    },
+    "outcome": "success",
+    "lesson": "Signs on walls pointed the right way. Following them saved actions.",
+    "times_observed": 3,
+    "last_seen": "2026-11-15",
+    "tags": [
+      "sign",
+      "route"
+    ]
+  },
+  {
+    "id": "exp_012",
+    "environment": "house_B",
+    "situation": {
+      "location_type": "hallway",
+      "visible": [
+        "sign"
+      ],
+      "mission": "do not enter kitchen"
+    },
+    "action": {
+      "action": "MOVE_TO_ADJACENT_LOCATION",
+      "direction": "N"
+    },
+    "outcome": "failure",
+    "lesson": "Assumed the room with the KITCHEN sign was the kitchen. The sign only pointed to it from there.",
+    "times_observed": 1,
+    "last_seen": "2026-12-04",
+    "tags": [
+      "sign",
+      "kitchen",
+      "mistake"
+    ]
+  },
+  {
+    "id": "exp_013",
+    "environment": "house_A",
+    "situation": {
+      "location_type": "dining_room",
+      "visible": [
+        "shelf",
+        "cup"
+      ],
+      "mission": "find cup next to saucer"
+    },
+    "action": {
+      "action": "TAKE_PICTURE",
+      "target": "cup"
+    },
+    "outcome": "failure",
+    "lesson": "A green cup on the shelf was a distractor. The right cup was on the table next to a saucer.",
+    "times_observed": 1,
+    "last_seen": "2026-11-27",
+    "tags": [
+      "distractor",
+      "cup"
+    ]
+  },
+  {
+    "id": "exp_014",
+    "environment": "house_B",
+    "situation": {
+      "location_type": "kitchen",
+      "visible": [
+        "cup",
+        "saucer",
+        "counter"
+      ],
+      "mission": "find cup next to saucer, avoid kitchen"
+    },
+    "action": {
+      "action": "TAKE_PICTURE",
+      "target": "cup"
+    },
+    "outcome": "failure",
+    "lesson": "Found a cup next to a saucer, but it was in the kitchen. Mission failed because the kitchen was off-limits.",
+    "times_observed": 1,
+    "last_seen": "2026-12-06",
+    "tags": [
+      "kitchen",
+      "restriction",
+      "cup"
+    ]
+  },
+  {
+    "id": "exp_015",
+    "environment": "house_A",
+    "situation": {
+      "location_type": "entrance",
+      "visible": [
+        "shoe_rack"
+      ],
+      "mission": "any"
+    },
+    "action": {
+      "action": "EXPLORE"
+    },
+    "outcome": "success",
+    "lesson": "Looking around at the start shows what is through each doorway and costs only one action.",
+    "times_observed": 6,
+    "last_seen": "2026-11-28",
+    "tags": [
+      "explore",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "exp_016",
+    "environment": "house_A",
+    "situation": {
+      "location_type": "any",
+      "visible": [],
+      "mission": "return to start"
+    },
+    "action": {
+      "action": "RETURN"
+    },
+    "outcome": "success",
+    "lesson": "RETURN follows only routes already walked. It is cheaper when the path back is short.",
+    "times_observed": 5,
+    "last_seen": "2026-11-28",
+    "tags": [
+      "return",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "exp_017",
+    "environment": "house_B",
+    "situation": {
+      "location_type": "corridor",
+      "visible": [
+        "doorway"
+      ],
+      "mission": "find cup"
+    },
+    "action": {
+      "action": "MOVE_TO_ADJACENT_LOCATION",
+      "direction": "E"
+    },
+    "outcome": "success",
+    "lesson": "An unexplored corridor led to a sunroom with a cup on a bench.",
+    "times_observed": 1,
+    "last_seen": "2026-12-07",
+    "tags": [
+      "curiosity",
+      "unexplored",
+      "cup"
+    ]
+  },
+  {
+    "id": "exp_018",
+    "environment": "house_B",
+    "situation": {
+      "location_type": "closet",
+      "visible": [
+        "vacuum"
+      ],
+      "mission": "find cup"
+    },
+    "action": {
+      "action": "EXPLORE"
+    },
+    "outcome": "failure",
+    "lesson": "Small closets never had cups. Exploring one wasted 2 actions.",
+    "times_observed": 2,
+    "last_seen": "2026-12-07",
+    "tags": [
+      "dead_end",
+      "closet"
+    ]
+  },
+  {
+    "id": "exp_019",
+    "environment": "house_A",
+    "situation": {
+      "location_type": "dining_room",
+      "visible": [
+        "mug",
+        "saucer"
+      ],
+      "mission": "find cup next to saucer"
+    },
+    "action": {
+      "action": "INSPECT",
+      "target": "mug"
+    },
+    "outcome": "success",
+    "lesson": "The detector called a cup a 'mug'. Inspecting it confirmed it was the target cup.",
+    "times_observed": 1,
+    "last_seen": "2026-11-29",
+    "tags": [
+      "detector_error",
+      "cup"
+    ]
+  },
+  {
+    "id": "exp_020",
+    "environment": "house_B",
+    "situation": {
+      "location_type": "living_room",
+      "visible": [
+        "sofa"
+      ],
+      "mission": "find cup"
+    },
+    "action": {
+      "action": "MOVE_TO_ADJACENT_LOCATION",
+      "direction": "N"
+    },
+    "outcome": "failure",
+    "lesson": "Living room north door to the dining room was locked.",
+    "times_observed": 1,
+    "last_seen": "2026-12-06",
+    "tags": [
+      "blocked",
+      "living_room"
+    ]
+  },
+  {
+    "id": "exp_021",
+    "environment": "house_A",
+    "situation": {
+      "location_type": "living_room",
+      "visible": [
+        "sofa"
+      ],
+      "mission": "find cup"
+    },
+    "action": {
+      "action": "MOVE_TO_ADJACENT_LOCATION",
+      "direction": "N"
+    },
+    "outcome": "success",
+    "lesson": "Living room north door led to the dining room.",
+    "times_observed": 3,
+    "last_seen": "2026-11-26",
+    "tags": [
+      "route",
+      "living_room"
+    ]
+  },
+  {
+    "id": "exp_022",
+    "environment": "house_A",
+    "situation": {
+      "location_type": "hallway",
+      "visible": [
+        "counter",
+        "fridge",
+        "stove"
+      ],
+      "mission": "avoid kitchen"
+    },
+    "action": {
+      "action": "EXPLORE"
+    },
+    "outcome": "success",
+    "lesson": "Seeing a fridge, stove or sink through a doorway was a reliable sign of a kitchen.",
+    "times_observed": 4,
+    "last_seen": "2026-11-28",
+    "tags": [
+      "kitchen",
+      "explore"
+    ]
+  }
+]

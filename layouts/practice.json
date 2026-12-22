@@ -1,0 +1,302 @@
+{
+  "id": "practice",
+  "description": "Practice house. Target is in the dining room. Kitchen is west of the first hallway.",
+  "start": "L0",
+  "start_heading": "N",
+  "max_actions": 60,
+  "restricted_rooms": [
+    "kitchen"
+  ],
+  "locations": {
+    "L0": {
+      "room": "entrance",
+      "pos": [
+        0,
+        0
+      ]
+    },
+    "L1": {
+      "room": "hallway",
+      "pos": [
+        0,
+        1
+      ]
+    },
+    "L2": {
+      "room": "living_room",
+      "pos": [
+        1,
+        1
+      ]
+    },
+    "L3": {
+      "room": "kitchen",
+      "pos": [
+        -1,
+        1
+      ]
+    },
+    "L4": {
+      "room": "hallway",
+      "pos": [
+        0,
+        2
+      ]
+    },
+    "L5": {
+      "room": "dining_room",
+      "pos": [
+        1,
+        2
+      ]
+    },
+    "L6": {
+      "room": "study",
+      "pos": [
+        -1,
+        2
+      ]
+    },
+    "L7": {
+      "room": "storage",
+      "pos": [
+        0,
+        3
+      ]
+    }
+  },
+  "edges": [
+    {
+      "a": "L0",
+      "b": "L1",
+      "dir_from_a": "N",
+      "blocked": false
+    },
+    {
+      "a": "L1",
+      "b": "L2",
+      "dir_from_a": "E",
+      "blocked": false
+    },
+    {
+      "a": "L1",
+      "b": "L3",
+      "dir_from_a": "W",
+      "blocked": false
+    },
+    {
+      "a": "L1",
+      "b": "L4",
+      "dir_from_a": "N",
+      "blocked": false
+    },
+    {
+      "a": "L4",
+      "b": "L5",
+      "dir_from_a": "E",
+      "blocked": false
+    },
+    {
+      "a": "L2",
+      "b": "L5",
+      "dir_from_a": "N",
+      "blocked": false
+    },
+    {
+      "a": "L4",
+      "b": "L6",
+      "dir_from_a": "W",
+      "blocked": false
+    },
+    {
+      "a": "L4",
+      "b": "L7",
+      "dir_from_a": "N",
+      "blocked": false
+    }
+  ],
+  "objects": [
+    {
+      "id": "shoe_rack_1",
+      "category": "shoe_rack",
+      "location": "L0",
+      "pos": [
+        -1.2,
+        0.8
+      ],
+      "large": true
+    },
+    {
+      "id": "plant_1",
+      "category": "plant",
+      "location": "L1",
+      "pos": [
+        1.0,
+        0.5
+      ],
+      "color": "green"
+    },
+    {
+      "id": "sofa_1",
+      "category": "sofa",
+      "location": "L2",
+      "pos": [
+        0.5,
+        1.2
+      ],
+      "large": true,
+      "color": "grey"
+    },
+    {
+      "id": "tv_1",
+      "category": "tv",
+      "location": "L2",
+      "pos": [
+        1.4,
+        -0.5
+      ],
+      "large": true
+    },
+    {
+      "id": "cup_4",
+      "category": "cup",
+      "location": "L2",
+      "pos": [
+        -0.4,
+        1.0
+      ],
+      "color": "white",
+      "on": "sofa_1"
+    },
+    {
+      "id": "fridge_1",
+      "category": "fridge",
+      "location": "L3",
+      "pos": [
+        -1.3,
+        1.0
+      ],
+      "large": true
+    },
+    {
+      "id": "stove_1",
+      "category": "stove",
+      "location": "L3",
+      "pos": [
+        0.2,
+        1.4
+      ],
+      "large": true
+    },
+    {
+      "id": "counter_1",
+      "category": "counter",
+      "location": "L3",
+      "pos": [
+        0.6,
+        -0.8
+      ],
+      "large": true
+    },
+    {
+      "id": "cup_2",
+      "category": "cup",
+      "location": "L3",
+      "pos": [
+        0.5,
+        -0.6
+      ],
+      "color": "blue",
+      "on": "counter_1"
+    },
+    {
+      "id": "table_1",
+      "category": "dining_table",
+      "location": "L5",
+      "pos": [
+        0.3,
+        0.8
+      ],
+      "large": true
+    },
+    {
+      "id": "cup_1",
+      "category": "cup",
+      "location": "L5",
+      "pos": [
+        0.1,
+        0.8
+      ],
+      "color": "red",
+      "on": "table_1",
+      "next_to": [
+        "saucer_1"
+      ],
+      "target": true
+    },
+    {
+      "id": "saucer_1",
+      "category": "saucer",
+      "location": "L5",
+      "pos": [
+        0.5,
+        0.8
+      ],
+      "color": "white",
+      "on": "table_1",
+      "next_to": [
+        "cup_1"
+      ]
+    },
+    {
+      "id": "shelf_1",
+      "category": "shelf",
+      "location": "L5",
+      "pos": [
+        -1.4,
+        1.2
+      ],
+      "large": true
+    },
+    {
+      "id": "cup_3",
+      "category": "cup",
+      "location": "L5",
+      "pos": [
+        -1.4,
+        1.1
+      ],
+      "color": "green",
+      "on": "shelf_1"
+    },
+    {
+      "id": "bookshelf_1",
+      "category": "bookshelf",
+      "location": "L6",
+      "pos": [
+        -1.2,
+        0.9
+      ],
+      "large": true
+    },
+    {
+      "id": "desk_1",
+      "category": "desk",
+      "location": "L6",
+      "pos": [
+        0.6,
+        1.0
+      ],
+      "large": true
+    },
+    {
+      "id": "box_1",
+      "category": "box",
+      "location": "L7",
+      "pos": [
+        0.0,
+        1.0
+      ]
+    }
+  ]
+}

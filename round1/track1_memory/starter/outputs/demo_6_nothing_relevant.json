@@ -1,0 +1,17 @@
+{
+  "demo": "6_nothing_relevant",
+  "input": {
+    "id": "q5_unknown",
+    "situation": {
+      "location_type": "garage",
+      "visible": [
+        "car"
+      ],
+      "mission": "find cup"
+    },
+    "note": "Nothing relevant exists. A good system says so instead of returning random experiences."
+  },
+  "output": [],
+  "status": "ok",
+  "note": ""
+}

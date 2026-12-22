@@ -1,0 +1,72 @@
+[
+  {
+    "id": "q1_retrieve",
+    "situation": {
+      "location_type": "dining_room",
+      "visible": [
+        "dining_table",
+        "cup"
+      ],
+      "mission": "find cup next to saucer"
+    }
+  },
+  {
+    "id": "q2_kitchen_glimpse",
+    "situation": {
+      "location_type": "hallway",
+      "visible": [
+        "doorway"
+      ],
+      "glimpses": {
+        "W": [
+          "fridge",
+          "stove"
+        ]
+      },
+      "mission": "avoid kitchen"
+    }
+  },
+  {
+    "id": "q3_conflict",
+    "situation": {
+      "location_type": "hallway",
+      "visible": [
+        "plant",
+        "doorway"
+      ],
+      "mission": "find cup"
+    },
+    "note": "Prior exp_001 says go north. The current-run example shows north from L1 failed (door_locked)."
+  },
+  {
+    "id": "q4_occlusion",
+    "situation": {
+      "location_type": "study",
+      "visible": [
+        "desk",
+        "lamp"
+      ],
+      "mission": "find cup next to saucer"
+    }
+  },
+  {
+    "id": "q5_unknown",
+    "situation": {
+      "location_type": "garage",
+      "visible": [
+        "car"
+      ],
+      "mission": "find cup"
+    },
+    "note": "Nothing relevant exists. A good system says so instead of returning random experiences."
+  },
+  {
+    "id": "q6_door_now",
+    "situation": {
+      "location_type": "hallway",
+      "location_id": "L1",
+      "mission": "find cup"
+    },
+    "note": "Use current_run_door_changes.jsonl. North from L1 was locked (step 2), worked (step 6), then locked again (step 9). What does your memory say about that door now, and what history does it keep?"
+  }
+]

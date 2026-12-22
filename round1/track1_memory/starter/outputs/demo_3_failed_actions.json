@@ -1,0 +1,35 @@
+{
+  "demo": "3_failed_actions",
+  "input": "current_run_example.jsonl",
+  "output": [
+    {
+      "step": 4,
+      "location_id": "L1",
+      "pose": {
+        "x": 0.0,
+        "y": 4.0,
+        "heading": "N"
+      },
+      "observed": [
+        {
+          "label": "plant",
+          "attributes": {
+            "color": "green"
+          },
+          "partially_visible": false
+        }
+      ],
+      "action": {
+        "action": "MOVE_TO_ADJACENT_LOCATION",
+        "direction": "N"
+      },
+      "outcome": {
+        "status": "failed",
+        "reason": "door_locked"
+      },
+      "arrived_at": "L1"
+    }
+  ],
+  "status": "ok",
+  "note": ""
+}

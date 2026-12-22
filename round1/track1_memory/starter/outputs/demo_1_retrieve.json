@@ -1,0 +1,101 @@
+{
+  "demo": "1_retrieve",
+  "input": {
+    "id": "q1_retrieve",
+    "situation": {
+      "location_type": "dining_room",
+      "visible": [
+        "dining_table",
+        "cup"
+      ],
+      "mission": "find cup next to saucer"
+    }
+  },
+  "output": [
+    [
+      {
+        "id": "exp_003",
+        "environment": "house_A",
+        "situation": {
+          "location_type": "dining_room",
+          "visible": [
+            "dining_table",
+            "cup",
+            "saucer"
+          ],
+          "mission": "find cup next to saucer"
+        },
+        "action": {
+          "action": "TAKE_PICTURE",
+          "target": "cup"
+        },
+        "outcome": "success",
+        "lesson": "Cups next to saucers were usually on the dining table.",
+        "times_observed": 5,
+        "last_seen": "2026-11-28",
+        "tags": [
+          "cup",
+          "saucer",
+          "dining_room"
+        ]
+      },
+      8.25
+    ],
+    [
+      {
+        "id": "exp_013",
+        "environment": "house_A",
+        "situation": {
+          "location_type": "dining_room",
+          "visible": [
+            "shelf",
+            "cup"
+          ],
+          "mission": "find cup next to saucer"
+        },
+        "action": {
+          "action": "TAKE_PICTURE",
+          "target": "cup"
+        },
+        "outcome": "failure",
+        "lesson": "A green cup on the shelf was a distractor. The right cup was on the table next to a saucer.",
+        "times_observed": 1,
+        "last_seen": "2026-11-27",
+        "tags": [
+          "distractor",
+          "cup"
+        ]
+      },
+      6.05
+    ],
+    [
+      {
+        "id": "exp_019",
+        "environment": "house_A",
+        "situation": {
+          "location_type": "dining_room",
+          "visible": [
+            "mug",
+            "saucer"
+          ],
+          "mission": "find cup next to saucer"
+        },
+        "action": {
+          "action": "INSPECT",
+          "target": "mug"
+        },
+        "outcome": "success",
+        "lesson": "The detector called a cup a 'mug'. Inspecting it confirmed it was the target cup.",
+        "times_observed": 1,
+        "last_seen": "2026-11-29",
+        "tags": [
+          "detector_error",
+          "cup"
+        ]
+      },
+      4.05
+    ]
+  ],
+  "status": "ok",
+  "note": ""
+}

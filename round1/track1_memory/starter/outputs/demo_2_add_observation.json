@@ -1,0 +1,39 @@
+{
+  "demo": "2_add_observation",
+  "input": {
+    "step": 12,
+    "location_id": "L1",
+    "observed": [
+      {
+        "label": "plant",
+        "attributes": {}
+      }
+    ],
+    "action": {
+      "action": "EXPLORE"
+    },
+    "outcome": {
+      "status": "success"
+    },
+    "arrived_at": "L1"
+  },
+  "output": {
+    "step": 12,
+    "location_id": "L1",
+    "observed": [
+      {
+        "label": "plant",
+        "attributes": {}
+      }
+    ],
+    "action": {
+      "action": "EXPLORE"
+    },
+    "outcome": {
+      "status": "success"
+    },
+    "arrived_at": "L1"
+  },
+  "status": "ok",
+  "note": ""
+}

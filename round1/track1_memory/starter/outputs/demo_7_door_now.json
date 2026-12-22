@@ -1,0 +1,158 @@
+{
+  "demo": "7_door_now",
+  "input": {
+    "id": "q6_door_now",
+    "situation": {
+      "location_type": "hallway",
+      "location_id": "L1",
+      "mission": "find cup"
+    },
+    "note": "Use current_run_door_changes.jsonl. North from L1 was locked (step 2), worked (step 6), then locked again (step 9). What does your memory say about that door now, and what history does it keep?"
+  },
+  "output": {
+    "prior": [],
+    "current_run": [
+      {
+        "fact": "saw plant at L1",
+        "location": "L1",
+        "source": "step:2",
+        "observed_at": 2,
+        "confidence": 0.95,
+        "status": "known",
+        "kind": "observed",
+        "persistence": "temporary",
+        "supporting": [
+          "step:2"
+        ],
+        "counterexamples": []
+      },
+      {
+        "fact": "door N of L1 is locked",
+        "location": "L1",
+        "source": "step:2",
+        "observed_at": 2,
+        "confidence": 0.95,
+        "status": "contradicted",
+        "kind": "observed",
+        "persistence": "temporary",
+        "supporting": [
+          "step:2"
+        ],
+        "counterexamples": [
+          "step:6"
+        ]
+      },
+      {
+        "fact": "saw plant at L1",
+        "location": "L1",
+        "source": "step:3",
+        "observed_at": 3,
+        "confidence": 0.95,
+        "status": "known",
+        "kind": "observed",
+        "persistence": "temporary",
+        "supporting": [
+          "step:3"
+        ],
+        "counterexamples": []
+      },
+      {
+        "fact": "door W of L1 is open (leads to L3)",
+        "location": "L1",
+        "source": "step:3",
+        "observed_at": 3,
+        "confidence": 0.95,
+        "status": "known",
+        "kind": "observed",
+        "persistence": "temporary",
+        "supporting": [
+          "step:3"
+        ],
+        "counterexamples": []
+      },
+      {
+        "fact": "saw plant at L1",
+        "location": "L1",
+        "source": "step:6",
+        "observed_at": 6,
+        "confidence": 0.95,
+        "status": "known",
+        "kind": "observed",
+        "persistence": "temporary",
+        "supporting": [
+          "step:6"
+        ],
+        "counterexamples": []
+      },
+      {
+        "fact": "door N of L1 is open (leads to L4)",
+        "location": "L1",
+        "source": "step:6",
+        "observed_at": 6,
+        "confidence": 0.95,
+        "status": "contradicted",
+        "kind": "observed",
+        "persistence": "temporary",
+        "supporting": [
+          "step:6"
+        ],
+        "counterexamples": [
+          "step:9"
+        ]
+      },
+      {
+        "fact": "saw plant at L1",
+        "location": "L1",
+        "source": "step:9",
+        "observed_at": 9,
+        "confidence": 0.95,
+        "status": "known",
+        "kind": "observed",
+        "persistence": "temporary",
+        "supporting": [
+          "step:9"
+        ],
+        "counterexamples": []
+      },
+      {
+        "fact": "door N of L1 is locked",
+        "location": "L1",
+        "source": "step:9",
+        "observed_at": 9,
+        "confidence": 0.95,
+        "status": "known",
+        "kind": "observed",
+        "persistence": "temporary",
+        "supporting": [
+          "step:9"
+        ],
+        "counterexamples": []
+      }
+    ],
+    "conflicts": [
+      {
+        "type": "state_change",
+        "belief": "door N of L1 is locked",
+        "source": "step:2",
+        "counterexamples": [
+          "step:6"
+        ]
+      },
+      {
+        "type": "state_change",
+        "belief": "door N of L1 is open (leads to L4)",
+        "source": "step:6",
+        "counterexamples": [
+          "step:9"
+        ]
+      }
+    ],
+    "unknowns": [
+      "state of door S at L1",
+      "state of door E at L1",
+      "no relevant prior experience for this situation"
+    ]
+  },
+  "status": "ok",
+  "note": ""
+}
